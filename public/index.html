@@ -1,0 +1,935 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Z-BOOST MLBB — Hệ Thống Cày Thuê Mobile Legends Top Server</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Chakra+Petch:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="bg-ambient" aria-hidden="true">
+    <div class="orb orb-gold"></div>
+    <div class="orb orb-violet"></div>
+    <div class="orb orb-emerald"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark">Z</span>
+        <div class="brand-text">
+          <span class="brand-title">Z-BOOST <span class="gold">MLBB</span></span>
+          <span class="brand-sub">Biệt Đội Cày Thuê Top Server</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#calculator">Tính Giá</a>
+        <a href="#boosters">Biệt Đội</a>
+        <a href="#pricing">Bảng Giá</a>
+        <a href="#tracker">Tra Cứu Đơn</a>
+        <a href="#reviews">Đánh Giá</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn-icon-pill" id="navMusicToggle" title="Bật / Tắt nhạc nền Oblivion">
+          <span class="eq-mini" id="navEq">
+            <i></i><i></i><i></i>
+          </span>
+          <span id="navMusicLabel">Nhạc Nền</span>
+        </button>
+        <button class="btn-ghost btn-sm" id="openAdminBtn">Quản Lý</button>
+        <a href="#calculator" class="btn-primary btn-sm">Đặt Đơn Ngay</a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Mở menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="pill-live">
+            <span class="pulse-dot"></span>
+            Mùa Giải Mới • 6 Siêu Cày Thủ Đang Hoạt Động 24/7
+          </div>
+
+          <h1 class="hero-title">
+            LEO RANK <span class="text-gradient">CHÍ TÔN THẦN THOẠI</span><br />
+            CÙNG BIỆT ĐỘI <span class="text-gold">Z-BOOST</span>
+          </h1>
+
+          <p class="hero-desc">
+            Dịch vụ cày thuê Mobile Legends: Bang Bang chuẩn tuyển thủ Top Server — đánh tay 100%, siêu tốc xuyên đêm, theo dõi tiến độ từng trận realtime và bảo hành tài khoản tuyệt đối.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#calculator" class="btn-primary btn-lg">
+              <span>⚡ Tính Giá &amp; Đặt Đơn</span>
+            </a>
+            <a href="#tracker" class="btn-outline btn-lg">
+              <span>🔍 Tra Cứu Đơn Hàng</span>
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <strong class="stat-num">2,660+</strong>
+              <span>Đơn Hoàn Thành</span>
+            </div>
+            <div class="stat-item">
+              <strong class="stat-num text-emerald">95.2%</strong>
+              <span>Winrate Trung Bình</span>
+            </div>
+            <div class="stat-item">
+              <strong class="stat-num text-gold">100%</strong>
+              <span>Đánh Tay • 0% Tool</span>
+            </div>
+            <div class="stat-item">
+              <strong class="stat-num">15 Phút</strong>
+              <span>Nhận Đơn Siêu Tốc</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Interactive Booster Spotlight -->
+        <div class="hero-showcase">
+          <div class="spotlight-card" id="heroSpotlight">
+            <!-- Populated by JS -->
+          </div>
+          <div class="spotlight-thumbs" id="heroThumbs">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Ticker -->
+    <section class="trust-strip">
+      <div class="container trust-grid">
+        <div class="trust-item">
+          <span class="trust-icon">🛡️</span>
+          <div>
+            <strong>Bảo Mật Tuyệt Đối</strong>
+            <p>Không dùng tài nguyên, ẩn danh không chat in-game</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon">⚡</span>
+          <div>
+            <strong>Chạy Đơn Ngay Lập Tức</strong>
+            <p>Có thể đặt cày đêm hoặc kéo Duo/Trio giữ nick</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon">🏆</span>
+          <div>
+            <strong>Cam Kết MVP &amp; Winrate</strong>
+            <p>Tuyển thủ 180–268+ sao, gánh cứng mọi kèo khó</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon">💎</span>
+          <div>
+            <strong>Hoàn Tiền 200%</strong>
+            <p>Nếu phát hiện hack, cheat hoặc làm sai cam kết</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Calculator & Booking Section -->
+    <section class="section" id="calculator">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">BẢNG TÍNH TỰ ĐỘNG</span>
+          <h2>Tính Giá &amp; Đặt Đơn <span class="text-gold">Cày Thuê MLBB</span></h2>
+          <p>Chọn gói dịch vụ, bậc rank mục tiêu và cày thủ yêu thích — hệ thống báo giá minh bạch ngay lập tức.</p>
+        </div>
+
+        <!-- Service Tabs -->
+        <div class="service-tabs" id="serviceTabs" role="tablist">
+          <button class="service-tab active" data-service="rank" role="tab">
+            <span class="tab-emoji">⚔️</span>
+            <div>
+              <strong>Cày Rank</strong>
+              <small>Dũng Sĩ ➔ Chí Tôn</small>
+            </div>
+          </button>
+          <button class="service-tab" data-service="stars" role="tab">
+            <span class="tab-emoji">⭐</span>
+            <div>
+              <strong>Cày Sao Lẻ</strong>
+              <small>Theo từng sao Thần Thoại</small>
+            </div>
+          </button>
+          <button class="service-tab" data-service="mmr" role="tab">
+            <span class="tab-emoji">🏅</span>
+            <div>
+              <strong>Cày MMR / Top Tướng</strong>
+              <small>Top Huyện • Tỉnh • VN</small>
+            </div>
+          </button>
+          <button class="service-tab" data-service="placement" role="tab">
+            <span class="tab-emoji">🎯</span>
+            <div>
+              <strong>Phân Hạng / Cày Trận</strong>
+              <small>10 Trận Mythic • Cày WR</small>
+            </div>
+          </button>
+        </div>
+
+        <div class="calc-layout">
+          <!-- Left Config Column -->
+          <div class="calc-config">
+            <!-- Panel 1: Rank Boost -->
+            <div class="calc-panel card-glass" id="panel-rank">
+              <div class="rank-pair-grid">
+                <div class="rank-box">
+                  <div class="rank-box-head">
+                    <span class="step-num">01</span>
+                    <h3>Rank Hiện Tại</h3>
+                  </div>
+                  <div class="rank-emblem-preview" id="fromEmblem"></div>
+                  <div class="form-row">
+                    <label for="fromTier">Bậc Rank</label>
+                    <select id="fromTier" class="input-select"></select>
+                  </div>
+                  <div class="form-row" id="fromSubRow">
+                    <label id="fromSubLabel" for="fromStars">Số Sao</label>
+                    <div class="mythic-star-input">
+                      <input type="number" id="fromStars" class="input-field" min="0" max="25" value="10" />
+                      <span class="input-unit">Sao</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="rank-arrow-mid" aria-hidden="true">
+                  <div class="arrow-circle">➔</div>
+                </div>
+
+                <div class="rank-box">
+                  <div class="rank-box-head">
+                    <span class="step-num">02</span>
+                    <h3>Rank Mục Tiêu</h3>
+                  </div>
+                  <div class="rank-emblem-preview" id="toEmblem"></div>
+                  <div class="form-row">
+                    <label for="toTier">Bậc Rank</label>
+                    <select id="toTier" class="input-select"></select>
+                  </div>
+                  <div class="form-row" id="toSubRow">
+                    <label id="toSubLabel" for="toStars">Số Sao</label>
+                    <div class="mythic-star-input">
+                      <input type="number" id="toStars" class="input-field" min="0" max="24" value="15" />
+                      <span class="input-unit">Sao</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="calc-warning hidden" id="rankWarning"></div>
+            </div>
+
+            <!-- Panel 2: Star Boost -->
+            <div class="calc-panel card-glass hidden" id="panel-stars">
+              <div class="panel-title-row">
+                <h3>Cày Sao Lẻ Nhanh Chóng</h3>
+                <span class="badge-soft">Giá chuẩn theo bậc hiện tại</span>
+              </div>
+              <div class="form-grid-2">
+                <div class="form-row">
+                  <label for="starBracket">Bậc Rank Đang Cày</label>
+                  <select id="starBracket" class="input-select">
+                    <option value="epic">Sử Thi (8.000đ / sao)</option>
+                    <option value="legend">Huyền Thoại (12.000đ / sao)</option>
+                    <option value="mythic" selected>Thần Thoại 1–24 Sao (20.000đ / sao)</option>
+                    <option value="honor">Bách Chiến Thần Thoại 25–49 Sao (32.000đ / sao)</option>
+                    <option value="glory">Vinh Quang Thần Thoại 50–99 Sao (48.000đ / sao)</option>
+                    <option value="immortal">Chí Tôn Thần Thoại 100+ Sao (65.000đ / sao)</option>
+                  </select>
+                </div>
+                <div class="form-row">
+                  <label for="starCount">Số Sao Muốn Cày: <strong class="text-gold" id="starCountLabel">15 Sao</strong></label>
+                  <input type="range" id="starCount" class="range-slider" min="1" max="60" value="15" />
+                  <div class="range-ticks"><span>1 sao</span><span>15 sao</span><span>30 sao</span><span>60 sao</span></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Panel 3: MMR / Hero Top -->
+            <div class="calc-panel card-glass hidden" id="panel-mmr">
+              <div class="panel-title-row">
+                <h3>Cày Điểm MMR &amp; Danh Hiệu Top Tướng</h3>
+                <span class="badge-soft">Cam kết giữ WR tướng đẹp</span>
+              </div>
+              <div class="form-grid-2">
+                <div class="form-row">
+                  <label for="mmrHero">Chọn Tướng Cần Cày</label>
+                  <select id="mmrHero" class="input-select">
+                    <option value="Lancelot">Lancelot (Sát Thủ)</option>
+                    <option value="Ling">Ling (Sát Thủ)</option>
+                    <option value="Fanny">Fanny (Sát Thủ)</option>
+                    <option value="Hayabusa">Hayabusa (Sát Thủ)</option>
+                    <option value="Suyou">Suyou (Sát Thủ / Đấu Sĩ)</option>
+                    <option value="Beatrix">Beatrix (Xạ Thủ)</option>
+                    <option value="Granger">Granger (Xạ Thủ)</option>
+                    <option value="Kagura">Kagura (Pháp Sư)</option>
+                    <option value="Zhuxin">Zhuxin (Pháp Sư)</option>
+                    <option value="Chou">Chou (Đấu Sĩ)</option>
+                    <option value="Arlott">Arlott (Đấu Sĩ)</option>
+                    <option value="Lukas">Lukas (Đấu Sĩ)</option>
+                    <option value="Tigreal">Tigreal (Đỡ Đòn)</option>
+                    <option value="Angela">Angela (Hỗ Trợ)</option>
+                    <option value="Tướng Khác">Tướng Khác (Ghi chú khi đặt)</option>
+                  </select>
+                </div>
+                <div class="form-row">
+                  <label for="mmrPackage">Gói Mục Tiêu</label>
+                  <select id="mmrPackage" class="input-select">
+                    <option value="500">+500 Điểm MMR (200.000đ)</option>
+                    <option value="1000" selected>+1.000 Điểm MMR — Lên Top Huyện (380.000đ)</option>
+                    <option value="1500">+1.500 Điểm MMR — Lên Top Tỉnh (560.000đ)</option>
+                    <option value="2500">+2.500 Điểm MMR — Tranh Top Việt Nam (920.000đ)</option>
+                    <option value="4000">+4.000 Điểm MMR — Đua Top Toàn Cầu (1.450.000đ)</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <!-- Panel 4: Placement / Winrate -->
+            <div class="calc-panel card-glass hidden" id="panel-placement">
+              <div class="panel-title-row">
+                <h3>Đánh Phân Hạng Thần Thoại &amp; Kéo Winrate</h3>
+                <span class="badge-soft">Tỷ lệ thắng 90%+</span>
+              </div>
+              <div class="form-grid-2">
+                <div class="form-row">
+                  <label for="placementMode">Chọn Hình Thức</label>
+                  <select id="placementMode" class="input-select">
+                    <option value="mythic10" selected>Đánh Full 10 Trận Phân Hạng Thần Thoại (220.000đ)</option>
+                    <option value="classic_wr">Cày Winrate Thường (15.000đ / trận thắng)</option>
+                    <option value="mcl">Vô Địch MCL / Giải Tuần (180.000đ / cúp)</option>
+                    <option value="coaching">Kéo Chung &amp; Coaching Macro 1-1 (45.000đ / trận)</option>
+                  </select>
+                </div>
+                <div class="form-row" id="placementCountWrap">
+                  <label for="placementMatches">Số Trận / Số Cúp: <strong class="text-gold" id="placementCountLabel">10 Trận</strong></label>
+                  <input type="range" id="placementMatches" class="range-slider" min="1" max="30" value="10" />
+                  <div class="range-ticks"><span>1</span><span>10</span><span>20</span><span>30</span></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Add-ons -->
+            <div class="card-glass addons-card">
+              <div class="panel-title-row">
+                <h3>Tùy Chọn Nâng Cao</h3>
+                <span class="muted-text">Tối ưu trải nghiệm theo ý bạn</span>
+              </div>
+              <div class="addons-grid">
+                <label class="addon-chip">
+                  <input type="checkbox" id="addonExpress" data-rate="0.25" data-label="Cày Siêu Tốc (+25%)" />
+                  <div class="addon-body">
+                    <div class="addon-top">
+                      <strong>⚡ Cày Siêu Tốc</strong>
+                      <span class="addon-price">+25%</span>
+                    </div>
+                    <small>Ưu tiên xếp lịch chạy ngay, rút ngắn 40% thời gian</small>
+                  </div>
+                </label>
+
+                <label class="addon-chip">
+                  <input type="checkbox" id="addonDuo" data-rate="0.35" data-label="Chơi Chung Duo/Trio (+35%)" />
+                  <div class="addon-body">
+                    <div class="addon-top">
+                      <strong>👥 Kéo Chung (Giữ Nick)</strong>
+                      <span class="addon-price">+35%</span>
+                    </div>
+                    <small>Tự cầm acc đánh cùng Cày Thủ qua lobby, không giao mật khẩu</small>
+                  </div>
+                </label>
+
+                <label class="addon-chip">
+                  <input type="checkbox" id="addonHero" data-rate="0.15" data-label="Chỉ Định Tướng (+15%)" />
+                  <div class="addon-body">
+                    <div class="addon-top">
+                      <strong>🎯 Chỉ Định Tướng</strong>
+                      <span class="addon-price">+15%</span>
+                    </div>
+                    <small>Cày bằng đúng vị tướng bạn muốn đẩy MMR / Mastery</small>
+                  </div>
+                </label>
+
+                <label class="addon-chip">
+                  <input type="checkbox" id="addonClip" data-rate="0.10" data-label="Gửi Clip Highlight MVP (+10%)" />
+                  <div class="addon-body">
+                    <div class="addon-top">
+                      <strong>🎥 Highlight MVP</strong>
+                      <span class="addon-price">+10%</span>
+                    </div>
+                    <small>Quay lại những pha Savage / Maniac / Outplay cực cháy</small>
+                  </div>
+                </label>
+
+                <label class="addon-chip addon-free">
+                  <input type="checkbox" id="addonOffline" data-rate="0" data-label="Chế Độ Ẩn Danh" checked />
+                  <div class="addon-body">
+                    <div class="addon-top">
+                      <strong>🛡️ Ẩn Danh &amp; Không Chat</strong>
+                      <span class="addon-price free">MIỄN PHÍ</span>
+                    </div>
+                    <small>Không trả lời tin nhắn bạn bè, không đụng vào Kim Cương</small>
+                  </div>
+                </label>
+              </div>
+
+              <div class="hero-note-wrap hidden" id="heroNoteWrap">
+                <label for="calcHeroNote">Tên tướng bạn muốn chỉ định (tối đa 3 tướng):</label>
+                <input type="text" id="calcHeroNote" class="input-field" placeholder="Ví dụ: Lancelot, Ling, Hayabusa..." />
+              </div>
+            </div>
+
+            <!-- Booster Picker -->
+            <div class="card-glass booster-picker-card">
+              <div class="panel-title-row">
+                <h3>Chọn Cày Thủ Phụ Trách</h3>
+                <span class="muted-text">Miễn phí chọn tuyển thủ yêu thích</span>
+              </div>
+              <div class="booster-picker-grid" id="boosterPickerGrid">
+                <!-- Populated by JS -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Summary Sidebar -->
+          <aside class="calc-summary">
+            <div class="summary-card card-glass">
+              <div class="summary-head">
+                <span class="summary-badge" id="sumServiceBadge">Cày Rank MLBB</span>
+                <span class="eta-pill" id="sumEta">⏱ 12 - 18 giờ</span>
+              </div>
+
+              <div class="summary-route">
+                <div class="route-node">
+                  <small>Bắt đầu</small>
+                  <strong id="sumFrom">Sử Thi II (1 Sao)</strong>
+                </div>
+                <span class="route-sep">➔</span>
+                <div class="route-node right">
+                  <small>Mục tiêu</small>
+                  <strong class="text-gold" id="sumTo">Thần Thoại (15 Sao)</strong>
+                </div>
+              </div>
+
+              <div class="summary-meta-row">
+                <span>Tổng khối lượng</span>
+                <strong id="sumUnits">49 Sao</strong>
+              </div>
+              <div class="summary-meta-row">
+                <span>Cày thủ</span>
+                <strong id="sumBooster">Ngẫu nhiên (Nhanh nhất)</strong>
+              </div>
+
+              <div class="summary-divider"></div>
+
+              <div class="summary-breakdown" id="sumBreakdown">
+                <!-- Populated by JS -->
+              </div>
+
+              <!-- Voucher -->
+              <div class="voucher-box">
+                <div class="voucher-input-row">
+                  <input type="text" id="voucherInput" class="input-field" placeholder="Nhập mã giảm giá..." />
+                  <button type="button" class="btn-outline btn-sm" id="applyVoucherBtn">Áp Dụng</button>
+                </div>
+                <div class="voucher-hints">
+                  <span>Mã hot:</span>
+                  <button type="button" class="voucher-chip" data-code="XAYDA10">XAYDA10 (-10%)</button>
+                  <button type="button" class="voucher-chip" data-code="NEWBIE50K">NEWBIE50K (-50k)</button>
+                  <button type="button" class="voucher-chip" data-code="VIP20">VIP20 (-20%)</button>
+                </div>
+                <p class="voucher-msg hidden" id="voucherMsg"></p>
+              </div>
+
+              <div class="summary-total">
+                <div>
+                  <span>Tổng Thanh Toán</span>
+                  <small class="strike hidden" id="sumOriginalPrice"></small>
+                </div>
+                <strong class="total-price" id="sumFinalPrice">0đ</strong>
+              </div>
+
+              <button type="button" class="btn-primary btn-block btn-lg" id="openCheckoutBtn">
+                Đặt Đơn Cày Ngay ➔
+              </button>
+
+              <p class="summary-foot">
+                🔒 Thanh toán xong nhận mã theo dõi realtime ngay. Hỗ trợ Zalo / Messenger 24/7.
+              </p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Boosters Roster Section -->
+    <section class="section" id="boosters">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">BIỆT ĐỘI HUYỀN THOẠI</span>
+          <h2>6 Tuyển Thủ <span class="text-gold">Chủ Lực Z-Boost</span></h2>
+          <p>Mỗi thành viên là một chiến thần gánh team thực thụ. Nhấn vào poster để xem chi tiết thông số &amp; chọn đặt riêng.</p>
+        </div>
+
+        <div class="role-filters" id="roleFilters">
+          <button class="filter-pill active" data-role="ALL">Tất Cả (6)</button>
+          <button class="filter-pill" data-role="Jungler">Jungler</button>
+          <button class="filter-pill" data-role="Mid">Mid Lane</button>
+          <button class="filter-pill" data-role="Gold">Gold / Assassin</button>
+          <button class="filter-pill" data-role="EXP">EXP Lane</button>
+          <button class="filter-pill" data-role="Roam">Roamer</button>
+          <button class="filter-pill" data-role="Flex">Đa Năng</button>
+        </div>
+
+        <div class="boosters-grid" id="boostersGrid">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing & Process Section -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">BẢNG GIÁ NIÊM YẾT</span>
+          <h2>Giá Cày Rank <span class="text-gold">Minh Bạch Từng Sao</span></h2>
+          <p>Không phụ phí ẩn. Đặt đơn từ 20 sao trở lên dùng ngay mã <strong>XAYDA10</strong> hoặc <strong>VIP20</strong> để tối ưu chi phí.</p>
+        </div>
+
+        <div class="price-cards-grid">
+          <div class="price-tier-card card-glass">
+            <div class="tier-head">
+              <span class="tier-dot" style="background:#38bdf8"></span>
+              <h3>Dũng Sĩ ➔ Đại Cao Thủ</h3>
+            </div>
+            <div class="tier-price">4.000đ – 6.000đ <span>/ sao</span></div>
+            <ul class="tier-list">
+              <li>Dũng Sĩ &amp; Tinh Anh: <strong>4.000đ / sao</strong></li>
+              <li>Cao Thủ: <strong>5.000đ / sao</strong></li>
+              <li>Đại Cao Thủ: <strong>6.000đ / sao</strong></li>
+              <li>Tốc độ: 20 – 30 sao / ngày</li>
+            </ul>
+          </div>
+
+          <div class="price-tier-card card-glass">
+            <div class="tier-head">
+              <span class="tier-dot" style="background:#10b981"></span>
+              <h3>Sử Thi &amp; Huyền Thoại</h3>
+            </div>
+            <div class="tier-price">8.000đ – 12.000đ <span>/ sao</span></div>
+            <ul class="tier-list">
+              <li>Sử Thi (0 – 25 sao): <strong>8.000đ / sao</strong></li>
+              <li>Huyền Thoại (0 – 25 sao): <strong>12.000đ / sao</strong></li>
+              <li>Combo Sử Thi ➔ Thần Thoại: <strong>~360k</strong></li>
+              <li>Winrate cam kết trên 92%</li>
+            </ul>
+          </div>
+
+          <div class="price-tier-card card-glass featured">
+            <div class="featured-ribbon">PHỔ BIẾN NHẤT</div>
+            <div class="tier-head">
+              <span class="tier-dot" style="background:#f5b942"></span>
+              <h3>Thần Thoại &amp; Bách Chiến</h3>
+            </div>
+            <div class="tier-price">20.000đ – 32.000đ <span>/ sao</span></div>
+            <ul class="tier-list">
+              <li>Phân Hạng 10 Trận Mythic: <strong>220.000đ</strong></li>
+              <li>Thần Thoại (1 – 24 sao): <strong>20.000đ / sao</strong></li>
+              <li>Bách Chiến Thần Thoại (25 – 49 sao): <strong>32.000đ / sao</strong></li>
+              <li>Tự do chọn Sỹ Kakarotto / Namruto / Sasuke</li>
+            </ul>
+          </div>
+
+          <div class="price-tier-card card-glass">
+            <div class="tier-head">
+              <span class="tier-dot" style="background:#ec4899"></span>
+              <h3>Vinh Quang &amp; Chí Tôn 100+</h3>
+            </div>
+            <div class="tier-price">48.000đ – 65.000đ <span>/ sao</span></div>
+            <ul class="tier-list">
+              <li>Vinh Quang Thần Thoại (50 – 99 sao): <strong>48.000đ / sao</strong></li>
+              <li>Chí Tôn Thần Thoại (100+ sao): <strong>65.000đ / sao</strong></li>
+              <li>Đội hình 2–3 Pro gánh team cực chắc</li>
+              <li>Hỗ trợ livestream / quay clip highlight</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 4-Step Process -->
+        <div class="process-grid">
+          <div class="process-step card-glass">
+            <span class="process-num">01</span>
+            <h4>Tính Giá &amp; Đặt Đơn</h4>
+            <p>Chọn bậc rank, dịch vụ và cày thủ yêu thích ngay trên bảng tính tự động.</p>
+          </div>
+          <div class="process-step card-glass">
+            <span class="process-num">02</span>
+            <h4>Thanh Toán &amp; Bàn Giao</h4>
+            <p>Quét VietQR / MoMo nhận mã đơn. Giao acc Moonton hoặc vào phòng kéo chung.</p>
+          </div>
+          <div class="process-step card-glass">
+            <span class="process-num">03</span>
+            <h4>Theo Dõi Từng Trận</h4>
+            <p>Nhập mã đơn ở mục Tra Cứu để xem số sao tăng lên và lịch sử KDA từng trận.</p>
+          </div>
+          <div class="process-step card-glass">
+            <span class="process-num">04</span>
+            <h4>Nghiệm Thu An Toàn</h4>
+            <p>Nhận thông báo hoàn tất, đăng nhập kiểm tra chuỗi thắng và đổi mật khẩu.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live Order Tracker Section -->
+    <section class="section" id="tracker">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">THEO DÕI REALTIME</span>
+          <h2>Tra Cứu <span class="text-gold">Tiến Độ Đơn Hàng</span></h2>
+          <p>Nhập mã đơn hàng (ví dụ: <strong>ZB-8801</strong>) để xem tiến độ cày, tuyển thủ phụ trách và lịch sử trận đấu mới nhất.</p>
+        </div>
+
+        <div class="tracker-shell card-glass">
+          <form class="tracker-search" id="trackerForm">
+            <input type="text" id="trackerInput" class="input-field input-lg" placeholder="Nhập mã đơn hàng (VD: ZB-8801)..." required />
+            <button type="submit" class="btn-primary btn-lg">Tra Cứu Ngay</button>
+          </form>
+
+          <div class="tracker-demos">
+            <span>Đơn mẫu đang hoạt động:</span>
+            <button type="button" class="demo-code-btn" data-code="ZB-8801">ZB-8801 (Đang cày — Sỹ Kakarotto)</button>
+            <button type="button" class="demo-code-btn" data-code="ZB-8802">ZB-8802 (Hoàn thành — Việt Bọ Hung)</button>
+            <button type="button" class="demo-code-btn" data-code="ZB-8803">ZB-8803 (Cày MMR — Nghĩa Sasuke)</button>
+          </div>
+
+          <div class="tracker-result" id="trackerResult">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Reviews Section -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">PHẢN HỒI THỰC TẾ</span>
+          <h2>Khách Hàng Nói Gì Về <span class="text-gold">Z-Boost</span></h2>
+          <p>Hơn 2.600+ game thủ MLBB tin tưởng giao acc mỗi mùa giải.</p>
+        </div>
+
+        <div class="reviews-layout">
+          <div class="reviews-grid" id="reviewsGrid">
+            <!-- Populated by JS -->
+          </div>
+
+          <form class="review-form card-glass" id="reviewForm">
+            <h3>Gửi Đánh Giá Của Bạn</h3>
+            <p class="muted-text">Đã trải nghiệm dịch vụ? Để lại vài dòng cho biệt đội nhé!</p>
+            <div class="form-row">
+              <label for="revAuthor">Tên / In-game của bạn</label>
+              <input type="text" id="revAuthor" class="input-field" placeholder="VD: Minh Khôi" required />
+            </div>
+            <div class="form-row">
+              <label for="revRankTag">Gói đã sử dụng</label>
+              <input type="text" id="revRankTag" class="input-field" placeholder="VD: Sử Thi ➔ Thần Thoại 25 Sao" />
+            </div>
+            <div class="form-row">
+              <label for="revBooster">Cày thủ thực hiện</label>
+              <select id="revBooster" class="input-select">
+                <option value="Sỹ Kakarotto">Sỹ Kakarotto</option>
+                <option value="Namruto">Namruto</option>
+                <option value="Nghĩa Sasuke">Nghĩa Sasuke</option>
+                <option value="Việt Bọ Hung">Việt Bọ Hung</option>
+                <option value="Phúc Pi Cố Lô">Phúc Pi Cố Lô</option>
+                <option value="Đạt Buu">Đạt Buu</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label for="revRating">Chấm điểm</label>
+              <select id="revRating" class="input-select">
+                <option value="5">★★★★★ — 5/5 Xuất Sắc</option>
+                <option value="4">★★★★☆ — 4/5 Rất Tốt</option>
+                <option value="3">★★★☆☆ — 3/5 Ổn</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label for="revContent">Cảm nhận của bạn</label>
+              <textarea id="revContent" class="input-field" rows="3" placeholder="Tốc độ cày, thái độ hỗ trợ, tỷ lệ thắng..." required></textarea>
+            </div>
+            <button type="submit" class="btn-primary btn-block">Đăng Đánh Giá</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="brand">
+          <span class="brand-mark">Z</span>
+          <div class="brand-text">
+            <span class="brand-title">Z-BOOST <span class="gold">MLBB</span></span>
+            <span class="brand-sub">Uy Tín • Siêu Tốc • Đánh Tay 100%</span>
+          </div>
+        </div>
+        <p class="footer-note">
+          Hệ thống cày thuê Mobile Legends: Bang Bang với đội hình 6 tuyển thủ tinh nhuệ: Sỹ Kakarotto, Namruto, Nghĩa Sasuke, Việt Bọ Hung, Phúc Pi Cố Lô &amp; Đạt Buu.
+        </p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h4>Dịch Vụ</h4>
+          <a href="#calculator">Cày Rank MLBB</a>
+          <a href="#calculator">Cày Sao Thần Thoại</a>
+          <a href="#calculator">Cày MMR / Top Tướng</a>
+          <a href="#calculator">Kéo Chung Duo / Trio</a>
+        </div>
+        <div>
+          <h4>Hỗ Trợ 24/7</h4>
+          <a href="#tracker">Tra Cứu Đơn Hàng</a>
+          <a href="#boosters">Đội Hình Cày Thủ</a>
+          <a href="#pricing">Bảng Giá Niêm Yết</a>
+          <a href="javascript:void(0)" id="footerAdminLink">Cổng Quản Lý (Admin)</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <span>© 2026 Z-BOOST MLBB. All rights reserved.</span>
+        <span>Hưng Yên • Long Biên • Toàn Quốc</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Gaming BGM Player -->
+  <div class="bgm-player" id="bgmPlayer">
+    <audio id="bgmAudio" src="/assets/oblivion-bgm.mp3" loop preload="none"></audio>
+    <button class="bgm-play-btn" id="bgmPlayBtn" aria-label="Phát / Tạm dừng nhạc nền">▶</button>
+    <div class="bgm-info">
+      <div class="bgm-title-row">
+        <span class="bgm-title">Oblivion — TheFatRat (Fred Eddy Remix)</span>
+        <span class="bgm-time" id="bgmTime">0:00</span>
+      </div>
+      <div class="bgm-controls-row">
+        <input type="range" id="bgmSeek" class="bgm-seek" min="0" max="100" value="0" />
+        <div class="bgm-vol-wrap">
+          <span class="bgm-vol-icon">🔊</span>
+          <input type="range" id="bgmVol" class="bgm-vol" min="0" max="100" value="45" />
+        </div>
+      </div>
+    </div>
+    <button class="bgm-collapse-btn" id="bgmCollapseBtn" title="Thu gọn / Mở rộng">−</button>
+  </div>
+
+  <!-- Checkout Modal -->
+  <div class="modal-backdrop hidden" id="checkoutModal" role="dialog" aria-modal="true">
+    <div class="modal-box modal-lg">
+      <button class="modal-close" data-close="checkoutModal" aria-label="Đóng">✕</button>
+
+      <!-- Step 1: Form -->
+      <div id="checkoutFormView">
+        <div class="modal-head">
+          <span class="section-tag">XÁC NHẬN ĐẶT ĐƠN</span>
+          <h3>Hoàn Tất Thông Tin Cày Thuê</h3>
+        </div>
+
+        <div class="checkout-summary-bar" id="checkoutSummaryBar"></div>
+
+        <form id="checkoutForm" class="checkout-grid">
+          <div class="checkout-left">
+            <div class="form-row">
+              <label for="coName">Tên / Biệt danh của bạn *</label>
+              <input type="text" id="coName" class="input-field" placeholder="VD: Hoàng Minh" required />
+            </div>
+            <div class="form-grid-2">
+              <div class="form-row">
+                <label for="coGameId">ID MLBB *</label>
+                <input type="text" id="coGameId" class="input-field" placeholder="VD: 582910442" required />
+              </div>
+              <div class="form-row">
+                <label for="coServerId">Server ID (4 số)</label>
+                <input type="text" id="coServerId" class="input-field" placeholder="VD: 2418" />
+              </div>
+            </div>
+            <div class="form-grid-2">
+              <div class="form-row">
+                <label for="coLoginMethod">Hình thức đăng nhập</label>
+                <select id="coLoginMethod" class="input-select">
+                  <option value="Moonton">Tài khoản Moonton (Khuyên dùng)</option>
+                  <option value="Facebook">Tài khoản Facebook</option>
+                  <option value="TikTok">Tài khoản TikTok</option>
+                  <option value="VK">Tài khoản VK</option>
+                  <option value="Kéo chung (Không đưa nick)">Kéo chung Duo/Trio (Không giao acc)</option>
+                </select>
+              </div>
+              <div class="form-row">
+                <label for="coContact">SĐT Zalo / Link Facebook *</label>
+                <input type="text" id="coContact" class="input-field" placeholder="VD: 0988xxxxxx" required />
+              </div>
+            </div>
+            <div class="form-row">
+              <label for="coNote">Ghi chú khung giờ chơi / yêu cầu riêng</label>
+              <textarea id="coNote" class="input-field" rows="2" placeholder="VD: Mình hay chơi buổi tối 20h-22h, tránh giờ đó giúp mình..."></textarea>
+            </div>
+          </div>
+
+          <div class="checkout-right">
+            <label class="pay-label">Phương thức thanh toán</label>
+            <div class="pay-methods" id="payMethods">
+              <label class="pay-option active">
+                <input type="radio" name="paymentMethod" value="VietQR" checked />
+                <span>🏦 VietQR 24/7</span>
+              </label>
+              <label class="pay-option">
+                <input type="radio" name="paymentMethod" value="MoMo" />
+                <span>💜 Ví MoMo</span>
+              </label>
+              <label class="pay-option">
+                <input type="radio" name="paymentMethod" value="ZaloPay" />
+                <span>💙 ZaloPay</span>
+              </label>
+            </div>
+
+            <div class="qr-card">
+              <div class="qr-visual" aria-hidden="true">
+                <svg viewBox="0 0 120 120" width="108" height="108">
+                  <rect width="120" height="120" rx="8" fill="#ffffff" />
+                  <g fill="#0b1020">
+                    <rect x="10" y="10" width="28" height="28" rx="3" />
+                    <rect x="15" y="15" width="18" height="18" fill="#ffffff" />
+                    <rect x="19" y="19" width="10" height="10" />
+                    <rect x="82" y="10" width="28" height="28" rx="3" />
+                    <rect x="87" y="15" width="18" height="18" fill="#ffffff" />
+                    <rect x="91" y="19" width="10" height="10" />
+                    <rect x="10" y="82" width="28" height="28" rx="3" />
+                    <rect x="15" y="87" width="18" height="18" fill="#ffffff" />
+                    <rect x="19" y="91" width="10" height="10" />
+                    <rect x="46" y="12" width="6" height="6" />
+                    <rect x="58" y="12" width="12" height="6" />
+                    <rect x="46" y="24" width="12" height="6" />
+                    <rect x="64" y="24" width="10" height="6" />
+                    <rect x="12" y="46" width="10" height="6" />
+                    <rect x="28" y="46" width="18" height="6" />
+                    <rect x="52" y="42" width="16" height="16" rx="3" fill="#d97706" />
+                    <rect x="74" y="46" width="12" height="6" />
+                    <rect x="92" y="46" width="16" height="6" />
+                    <rect x="12" y="60" width="22" height="6" />
+                    <rect x="42" y="64" width="10" height="10" />
+                    <rect x="60" y="64" width="18" height="6" />
+                    <rect x="84" y="60" width="24" height="6" />
+                    <rect x="46" y="82" width="14" height="6" />
+                    <rect x="68" y="82" width="10" height="12" />
+                    <rect x="86" y="76" width="22" height="6" />
+                    <rect x="46" y="96" width="8" height="14" />
+                    <rect x="60" y="100" width="22" height="10" />
+                    <rect x="88" y="90" width="20" height="20" />
+                    <rect x="94" y="96" width="8" height="8" fill="#ffffff" />
+                  </g>
+                </svg>
+              </div>
+              <div class="qr-details">
+                <div><span>Ngân hàng:</span> <strong>MB Bank — Z-BOOST</strong></div>
+                <div><span>STK:</span> <strong>8888 6666 9999</strong></div>
+                <div><span>Số tiền:</span> <strong class="text-gold" id="coPayAmount">0đ</strong></div>
+                <small>Nội dung chuyển khoản sẽ hiện sau khi tạo mã đơn.</small>
+              </div>
+            </div>
+
+            <button type="submit" class="btn-primary btn-block btn-lg" id="submitOrderBtn">
+              Xác Nhận Tạo Đơn Hàng
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Step 2: Success -->
+      <div id="checkoutSuccessView" class="checkout-success hidden">
+        <div class="success-icon">✓</div>
+        <h3>Tạo Đơn Thành Công!</h3>
+        <p>Đơn hàng của bạn đã được lưu vào hệ thống và gửi tới cày thủ.</p>
+        <div class="order-code-box">
+          <span>MÃ ĐƠN HÀNG CỦA BẠN</span>
+          <strong id="createdOrderCode">ZB-0000</strong>
+          <button type="button" class="btn-outline btn-sm" id="copyOrderCodeBtn">Sao Chép Mã</button>
+        </div>
+        <div class="success-details" id="createdOrderDetails"></div>
+        <div class="success-actions">
+          <button type="button" class="btn-primary" id="trackCreatedOrderBtn">Theo Dõi Đơn Này Ngay</button>
+          <button type="button" class="btn-ghost" data-close="checkoutModal">Đóng</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Booster Detail Lightbox Modal -->
+  <div class="modal-backdrop hidden" id="boosterModal" role="dialog" aria-modal="true">
+    <div class="modal-box modal-booster">
+      <button class="modal-close" data-close="boosterModal" aria-label="Đóng">✕</button>
+      <div class="booster-modal-grid" id="boosterModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Admin Dashboard Modal -->
+  <div class="modal-backdrop hidden" id="adminModal" role="dialog" aria-modal="true">
+    <div class="modal-box modal-xl">
+      <button class="modal-close" data-close="adminModal" aria-label="Đóng">✕</button>
+
+      <!-- Admin Login -->
+      <div id="adminLoginView" class="admin-login">
+        <span class="section-tag">CỔNG QUẢN TRỊ BIỆT ĐỘI</span>
+        <h3>Đăng Nhập Quản Lý Đơn Hàng</h3>
+        <p class="muted-text">Dành cho Admin &amp; 6 Tuyển Thủ cập nhật tiến độ sao, KDA và phân công đơn. (Mã PIN demo: <strong>1234</strong>)</p>
+        <form id="adminLoginForm" class="admin-pin-form">
+          <input type="password" id="adminPinInput" class="input-field input-lg" placeholder="Nhập mã PIN (1234)..." required />
+          <button type="submit" class="btn-primary btn-lg">Mở Bảng Quản Trị</button>
+        </form>
+        <p class="error-text hidden" id="adminPinError"></p>
+      </div>
+
+      <!-- Admin Workspace -->
+      <div id="adminWorkspace" class="hidden">
+        <div class="admin-header">
+          <div>
+            <span class="section-tag">ADMIN DASHBOARD</span>
+            <h3>Quản Lý Đơn Cày Thuê Realtime</h3>
+          </div>
+          <div class="admin-header-actions">
+            <button type="button" class="btn-outline btn-sm" id="adminRefreshBtn">↻ Làm Mới</button>
+            <button type="button" class="btn-ghost btn-sm" id="adminLogoutBtn">Đăng Xuất</button>
+          </div>
+        </div>
+
+        <div class="admin-kpis" id="adminKpis"></div>
+        <div class="admin-orders-list" id="adminOrdersList"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-stack" id="toastStack"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

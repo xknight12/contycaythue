@@ -1,0 +1,9 @@
+# Thư mục chứa các thư viện cài đặt (không đẩy lên GitHub)
+node_modules/
+
+# File chứa biến môi trường / mật khẩu / API key (nếu có)
+.env
+
+# File rác của hệ điều hành
+.DS_Store
+Thumbs.db

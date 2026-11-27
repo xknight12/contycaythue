@@ -1,0 +1,196 @@
+[
+  {
+    "code": "ZB-8486",
+    "createdAt": "2026-11-27T14:05:55.487Z",
+    "updatedAt": "2026-11-27T14:05:55.487Z",
+    "status": "pending",
+    "serviceType": "rank",
+    "serviceLabel": "Cày Rank MLBB",
+    "fromLabel": "Sử Thi (0★)",
+    "toLabel": "Huyền Thoại (15★)",
+    "unitLabel": "Sao",
+    "totalUnits": 40,
+    "completedUnits": 0,
+    "estimatedTime": "17 - 27 giờ",
+    "addons": [
+      "Chế Độ Ẩn Danh"
+    ],
+    "heroNote": "",
+    "voucher": "",
+    "basePrice": 380000,
+    "discountAmount": 0,
+    "finalPrice": 380000,
+    "paymentMethod": "VietQR",
+    "loginMethod": "Moonton",
+    "customerName": "hoàng",
+    "gameId": "123",
+    "serverId": "12",
+    "accountContact": "12",
+    "customerNote": "",
+    "assignedBoosterId": "viet-bo-hung",
+    "assignedBoosterName": "Việt Bọ Hung",
+    "winrate": 100,
+    "matchLogs": [
+      {
+        "time": "21:05",
+        "hero": "Hệ thống",
+        "kda": "-",
+        "result": "INFO",
+        "note": "Đơn ZB-8486 đã được tiếp nhận và phân công cho Việt Bọ Hung."
+      }
+    ]
+  },
+  {
+    "code": "ZB-8801",
+    "createdAt": "2026-11-27T04:15:00.000Z",
+    "updatedAt": "2026-11-27T11:40:00.000Z",
+    "status": "in_progress",
+    "serviceType": "rank",
+    "serviceLabel": "Cày Rank MLBB",
+    "fromLabel": "Thần Thoại 15 Sao",
+    "toLabel": "Vinh Quang Thần Thoại 50 Sao",
+    "unitLabel": "Sao",
+    "totalUnits": 35,
+    "completedUnits": 27,
+    "estimatedTime": "18 - 26 giờ",
+    "addons": [
+      "Cày Siêu Tốc (+25%)",
+      "Chế Độ Ẩn Danh"
+    ],
+    "heroNote": "Ưu tiên Lancelot / Ling",
+    "voucher": "XAYDA10",
+    "basePrice": 1000000,
+    "discountAmount": 100000,
+    "finalPrice": 1125000,
+    "paymentMethod": "VietQR",
+    "loginMethod": "Moonton",
+    "customerName": "Hoàng Minh",
+    "gameId": "582910442",
+    "serverId": "2418",
+    "accountContact": "0988412299",
+    "customerNote": "Cày tầm tối đến sáng giúp mình nhé shop",
+    "assignedBoosterId": "sy-kakarotto",
+    "assignedBoosterName": "Sỹ Kakarotto",
+    "winrate": 96,
+    "matchLogs": [
+      {
+        "time": "18:35",
+        "hero": "Lancelot",
+        "kda": "16/1/6",
+        "result": "VICTORY",
+        "note": "MVP • Chuỗi thắng 9 trận liên tiếp"
+      },
+      {
+        "time": "18:10",
+        "hero": "Ling",
+        "kda": "13/0/8",
+        "result": "VICTORY",
+        "note": "MVP • End game phút 11"
+      },
+      {
+        "time": "17:42",
+        "hero": "Suyou",
+        "kda": "11/2/9",
+        "result": "VICTORY",
+        "note": "Vàng • +1 Sao Bách Chiến"
+      }
+    ]
+  },
+  {
+    "code": "ZB-8802",
+    "createdAt": "2026-11-26T15:00:00.000Z",
+    "updatedAt": "2026-11-27T09:20:00.000Z",
+    "status": "completed",
+    "serviceType": "rank",
+    "serviceLabel": "Cày Rank MLBB",
+    "fromLabel": "Sử Thi (12 Sao)",
+    "toLabel": "Thần Thoại 1 Sao",
+    "unitLabel": "Sao",
+    "totalUnits": 34,
+    "completedUnits": 34,
+    "estimatedTime": "12 - 18 giờ",
+    "addons": [
+      "Chơi Chung Duo/Trio (+35%)"
+    ],
+    "heroNote": "",
+    "voucher": "",
+    "basePrice": 362000,
+    "discountAmount": 0,
+    "finalPrice": 489000,
+    "paymentMethod": "MoMo",
+    "loginMethod": "Kéo chung (Không đưa nick)",
+    "customerName": "Khánh Vy",
+    "gameId": "910284715",
+    "serverId": "2089",
+    "accountContact": "0912334789",
+    "customerNote": "Kéo chung đánh Angela/Floryn đi cùng nha",
+    "assignedBoosterId": "viet-bo-hung",
+    "assignedBoosterName": "Việt Bọ Hung",
+    "winrate": 94,
+    "matchLogs": [
+      {
+        "time": "16:12",
+        "hero": "Arlott",
+        "kda": "12/2/10",
+        "result": "VICTORY",
+        "note": "Hoàn thành mục tiêu Thần Thoại!"
+      },
+      {
+        "time": "15:48",
+        "hero": "Chou",
+        "kda": "9/1/14",
+        "result": "VICTORY",
+        "note": "MVP • Đá AD địch không kịp bấm Tốc Biến"
+      }
+    ]
+  },
+  {
+    "code": "ZB-8803",
+    "createdAt": "2026-11-27T09:50:00.000Z",
+    "updatedAt": "2026-11-27T12:05:00.000Z",
+    "status": "in_progress",
+    "serviceType": "mmr",
+    "serviceLabel": "Cày MMR / Top Tướng",
+    "fromLabel": "Hayabusa • 2.400 MMR",
+    "toLabel": "Hayabusa • 4.000 MMR (Top Tỉnh)",
+    "unitLabel": "Điểm MMR",
+    "totalUnits": 1600,
+    "completedUnits": 950,
+    "estimatedTime": "24 - 36 giờ",
+    "addons": [
+      "Chỉ Định Tướng (+15%)",
+      "Gửi Clip Highlight (+10%)"
+    ],
+    "heroNote": "Hayabusa",
+    "voucher": "NEWBIE50K",
+    "basePrice": 640000,
+    "discountAmount": 50000,
+    "finalPrice": 750000,
+    "paymentMethod": "VietQR",
+    "loginMethod": "Moonton",
+    "customerName": "Đức Anh",
+    "gameId": "441029384",
+    "serverId": "2310",
+    "accountContact": "0977112845",
+    "customerNote": "Giữ WR Hayabusa trên 75% giúp em",
+    "assignedBoosterId": "nghia-sasuke",
+    "assignedBoosterName": "Nghĩa Sasuke",
+    "winrate": 95,
+    "matchLogs": [
+      {
+        "time": "18:55",
+        "hero": "Hayabusa",
+        "kda": "15/0/5",
+        "result": "VICTORY",
+        "note": "MVP • +48 MMR • Savage hụt"
+      },
+      {
+        "time": "18:22",
+        "hero": "Hayabusa",
+        "kda": "11/1/8",
+        "result": "VICTORY",
+        "note": "MVP • +45 MMR"
+      }
+    ]
+  }
+]

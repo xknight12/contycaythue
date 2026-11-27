@@ -1,0 +1,38 @@
+[
+  {
+    "id": "rev-1",
+    "author": "Tuấn Kiệt",
+    "rankTag": "Huyền Thoại ➔ Bách Chiến Thần Thoại 25 Sao",
+    "boosterName": "Sỹ Kakarotto",
+    "rating": 5,
+    "content": "Đúng danh Hào Quang Người Hưng Yên! Đặt đơn tối qua, sáng ngủ dậy đã thấy chuỗi thắng 14 trận xanh lét, MVP liên tục. Uy tín tuyệt đối 10/10.",
+    "createdAt": "2026-11-25T10:15:00.000Z"
+  },
+  {
+    "id": "rev-2",
+    "author": "Bảo Ngọc",
+    "rankTag": "Kéo Chung Duo • Sử Thi ➔ Thần Thoại",
+    "boosterName": "Việt Bọ Hung",
+    "rating": 5,
+    "content": "Mình chọn gói kéo chung không cần đưa nick. Anh Cell đánh EXP siêu gắt, mic đọc kèo vui tính, lên Thần Thoại nhẹ tênh luôn!",
+    "createdAt": "2026-11-26T08:40:00.000Z"
+  },
+  {
+    "id": "rev-3",
+    "author": "Quốc Huy",
+    "rankTag": "Cày Top Tướng Beatrix • 3.800 MMR",
+    "boosterName": "Nghĩa Sasuke",
+    "rating": 5,
+    "content": "Nghĩa Sasuke bắn Beatrix với Hayabusa nét căng, còn gửi thêm clip highlight cực cháy. Giá mềm hơn nhiều shop khác mà làm siêu nhanh.",
+    "createdAt": "2026-11-26T16:20:00.000Z"
+  },
+  {
+    "id": "rev-4",
+    "author": "Minh Quân",
+    "rankTag": "Bách Chiến 30 ➔ Vinh Quang Thần Thoại 55 Sao",
+    "boosterName": "Đạt Buu",
+    "rating": 5,
+    "content": "Gói siêu tốc cày xuyên đêm đỉnh thật sự. Đạt Buu cầm Fanny & Julian phá đảo map, theo dõi tiến độ trên web từng trận rất yên tâm.",
+    "createdAt": "2026-11-27T07:10:00.000Z"
+  }
+]

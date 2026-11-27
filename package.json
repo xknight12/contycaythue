@@ -1,0 +1,17 @@
+{
+  "name": "z-boost-mlbb",
+  "version": "1.0.0",
+  "description": "Webapp Cày Thuê Mobile Legends: Bang Bang (MLBB) - Biệt Đội Z-Boost",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "mlbb",
+    "mobile-legends",
+    "boosting",
+    "cay-thue"
+  ],
+  "license": "MIT"
+}
