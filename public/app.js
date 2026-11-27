@@ -5,16 +5,16 @@
   // MLBB RANK & PRICING ENGINE
   // =========================================================
   const RANK_TIERS = [
-    { id: 'warrior', name: 'Dũng Sĩ', minStar: 0, maxStar: 9, totalStars: 9, pricePerStar: 4000, color: '#a87d52', accent: '#e0b384', isMythic: false },
-    { id: 'elite', name: 'Tinh Anh', minStar: 0, maxStar: 12, totalStars: 12, pricePerStar: 4000, color: '#94a3b8', accent: '#e2e8f0', isMythic: false },
-    { id: 'master', name: 'Cao Thủ', minStar: 0, maxStar: 16, totalStars: 16, pricePerStar: 5000, color: '#f59e0b', accent: '#fde68a', isMythic: false },
-    { id: 'grandmaster', name: 'Đại Cao Thủ', minStar: 0, maxStar: 25, totalStars: 25, pricePerStar: 6000, color: '#38bdf8', accent: '#bae6fd', isMythic: false },
-    { id: 'epic', name: 'Sử Thi', minStar: 0, maxStar: 25, totalStars: 25, pricePerStar: 8000, color: '#10b981', accent: '#6ee7b7', isMythic: false },
-    { id: 'legend', name: 'Huyền Thoại', minStar: 0, maxStar: 25, totalStars: 25, pricePerStar: 12000, color: '#f97316', accent: '#fed7aa', isMythic: false },
-    { id: 'mythic', name: 'Thần Thoại', isMythic: true, minStar: 0, maxStar: 24, pricePerStar: 20000, color: '#c084fc', accent: '#f3e8ff' },
-    { id: 'honor', name: 'Bách Chiến Thần Thoại', isMythic: true, minStar: 25, maxStar: 49, pricePerStar: 32000, color: '#38bdf8', accent: '#e0f2fe' },
-    { id: 'glory', name: 'Vinh Quang Thần Thoại', isMythic: true, minStar: 50, maxStar: 99, pricePerStar: 48000, color: '#f5b942', accent: '#fef08a' },
-    { id: 'immortal', name: 'Chí Tôn Thần Thoại', isMythic: true, minStar: 100, maxStar: 250, pricePerStar: 65000, color: '#f43f5e', accent: '#fecdd3' }
+    { id: 'warrior', name: 'Dũng Sĩ', icon: 'assets/ranks/warrior.png', minStar: 0, maxStar: 9, totalStars: 9, pricePerStar: 4000, color: '#a87d52', accent: '#e0b384', isMythic: false },
+    { id: 'elite', name: 'Tinh Anh', icon: 'assets/ranks/elite.png', minStar: 0, maxStar: 12, totalStars: 12, pricePerStar: 4000, color: '#94a3b8', accent: '#e2e8f0', isMythic: false },
+    { id: 'master', name: 'Cao Thủ', icon: 'assets/ranks/master.png', minStar: 0, maxStar: 16, totalStars: 16, pricePerStar: 5000, color: '#f59e0b', accent: '#fde68a', isMythic: false },
+    { id: 'grandmaster', name: 'Đại Cao Thủ', icon: 'assets/ranks/grandmaster.png', minStar: 0, maxStar: 25, totalStars: 25, pricePerStar: 6000, color: '#38bdf8', accent: '#bae6fd', isMythic: false },
+    { id: 'epic', name: 'Sử Thi', icon: 'assets/ranks/epic.png', minStar: 0, maxStar: 25, totalStars: 25, pricePerStar: 8000, color: '#10b981', accent: '#6ee7b7', isMythic: false },
+    { id: 'legend', name: 'Huyền Thoại', icon: 'assets/ranks/legend.png', minStar: 0, maxStar: 25, totalStars: 25, pricePerStar: 12000, color: '#f97316', accent: '#fed7aa', isMythic: false },
+    { id: 'mythic', name: 'Thần Thoại', icon: 'assets/ranks/mythic.png', isMythic: true, minStar: 0, maxStar: 24, pricePerStar: 20000, color: '#c084fc', accent: '#f3e8ff' },
+    { id: 'honor', name: 'Bách Chiến Thần Thoại', icon: 'assets/ranks/honor.png', isMythic: true, minStar: 25, maxStar: 49, pricePerStar: 32000, color: '#38bdf8', accent: '#e0f2fe' },
+    { id: 'glory', name: 'Vinh Quang Thần Thoại', icon: 'assets/ranks/glory.png', isMythic: true, minStar: 50, maxStar: 99, pricePerStar: 48000, color: '#f5b942', accent: '#fef08a' },
+    { id: 'immortal', name: 'Chí Tôn Thần Thoại', icon: 'assets/ranks/immortal.png', isMythic: true, minStar: 100, maxStar: 250, pricePerStar: 65000, color: '#f43f5e', accent: '#fecdd3' }
   ];
 
   const STAR_BRACKET_PRICES = {
@@ -102,25 +102,8 @@
       .replace(/"/g, '&quot;');
   }
 
-  function createRankEmblemSvg(tier) {
-    const c1 = tier.color;
-    const c2 = tier.accent;
-    const isHigh = tier.isMythic;
-    return `
-      <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <defs>
-          <linearGradient id="g-${tier.id}" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
-            <stop stop-color="${c2}"/>
-            <stop offset="1" stop-color="${c1}"/>
-          </linearGradient>
-        </defs>
-        ${isHigh ? `<path d="M6 20L16 28L12 38L4 32L6 20Z" fill="${c1}" opacity="0.65"/>
-                    <path d="M58 20L48 28L52 38L60 32L58 20Z" fill="${c1}" opacity="0.65"/>` : ''}
-        <path d="M32 5L52 15V34C52 46.5 43.2 55 32 59C20.8 55 12 46.5 12 34V15L32 5Z" fill="#0d1428" stroke="url(#g-${tier.id})" stroke-width="3"/>
-        <path d="M32 11L46 18.5V33C46 42.4 39.8 48.8 32 52C24.2 48.8 18 42.4 18 33V18.5L32 11Z" fill="url(#g-${tier.id})" fill-opacity="0.24"/>
-        <polygon points="32,18 35.8,26.8 45,27.8 38,34.1 40,43.2 32,38.4 24,43.2 26,34.1 19,27.8 28.2,26.8" fill="url(#g-${tier.id})"/>
-      </svg>
-    `;
+  function createRankEmblemMarkup(tier) {
+    return `<img class="rank-emblem-img" src="${tier.icon}" alt="${escapeHtml(tier.name)}" style="--rank-glow:${tier.color}" />`;
   }
 
   // =========================================================
@@ -394,7 +377,7 @@
     const wrap = document.getElementById(`${side}Emblem`);
     const stars = Math.max(tier.minStar, Math.min(tier.maxStar, Number(document.getElementById(`${side}Stars`).value) || tier.minStar));
     wrap.innerHTML = `
-      ${createRankEmblemSvg(tier)}
+      ${createRankEmblemMarkup(tier)}
       <div class="rank-emblem-meta">
         <strong style="color:${tier.accent}">${tier.name}</strong>
         <span>${stars} Sao</span>
@@ -766,7 +749,7 @@
 
           <div class="track-booster-row">
             <div class="track-booster-id">
-              <img src="${booster ? booster.image : '/assets/sy-kakarotto.png'}" alt="${escapeHtml(order.assignedBoosterName)}" />
+              <img src="${booster ? booster.image : 'assets/sy-succubus.jpg'}" alt="${escapeHtml(order.assignedBoosterName)}" />
               <div>
                 <div style="font-size:0.76rem;color:var(--text-muted)">Cày thủ đang thực hiện</div>
                 <strong>${escapeHtml(order.assignedBoosterName)}</strong>

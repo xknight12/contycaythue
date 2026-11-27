@@ -507,7 +507,7 @@ img {
 
 .spotlight-thumbs {
   display: grid;
-  grid-template-columns: repeat(6, 1fr);
+  grid-template-columns: repeat(7, 1fr);
   gap: 8px;
 }
 
@@ -745,11 +745,27 @@ img {
   margin-bottom: 14px;
 }
 
-.rank-emblem-preview svg {
-  width: 58px;
-  height: 58px;
+.rank-emblem-preview svg,
+.rank-emblem-preview .rank-emblem-img {
+  width: 66px;
+  height: 66px;
+  object-fit: contain;
   flex-shrink: 0;
-  filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.45));
+  filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.55)) drop-shadow(0 0 10px var(--rank-glow, rgba(245, 185, 66, 0.35)));
+}
+
+.price-tier-icons {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.price-tier-icons img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.5));
 }
 
 .rank-emblem-meta strong {
