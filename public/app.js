@@ -11,19 +11,19 @@
     { id: 'grandmaster', name: 'Đại Cao Thủ', icon: 'assets/ranks/grandmaster.png', minStar: 0, maxStar: 25, totalStars: 25, pricePerStar: 6000, color: '#38bdf8', accent: '#bae6fd', isMythic: false },
     { id: 'epic', name: 'Sử Thi', icon: 'assets/ranks/epic.png', minStar: 0, maxStar: 25, totalStars: 25, pricePerStar: 8000, color: '#10b981', accent: '#6ee7b7', isMythic: false },
     { id: 'legend', name: 'Huyền Thoại', icon: 'assets/ranks/legend.png', minStar: 0, maxStar: 25, totalStars: 25, pricePerStar: 12000, color: '#f97316', accent: '#fed7aa', isMythic: false },
-    { id: 'mythic', name: 'Thần Thoại', icon: 'assets/ranks/mythic.png', isMythic: true, minStar: 0, maxStar: 24, pricePerStar: 20000, color: '#c084fc', accent: '#f3e8ff' },
-    { id: 'honor', name: 'Bách Chiến Thần Thoại', icon: 'assets/ranks/honor.png', isMythic: true, minStar: 25, maxStar: 49, pricePerStar: 32000, color: '#38bdf8', accent: '#e0f2fe' },
-    { id: 'glory', name: 'Vinh Quang Thần Thoại', icon: 'assets/ranks/glory.png', isMythic: true, minStar: 50, maxStar: 99, pricePerStar: 48000, color: '#f5b942', accent: '#fef08a' },
-    { id: 'immortal', name: 'Chí Tôn Thần Thoại', icon: 'assets/ranks/immortal.png', isMythic: true, minStar: 100, maxStar: 250, pricePerStar: 65000, color: '#f43f5e', accent: '#fecdd3' }
+    { id: 'mythic', name: 'Thần Thoại', icon: 'assets/ranks/mythic.png', isMythic: true, minStar: 0, maxStar: 24, pricePerStar: 15000, color: '#c084fc', accent: '#f3e8ff' },
+    { id: 'honor', name: 'Bách Chiến Thần Thoại', icon: 'assets/ranks/honor.png', isMythic: true, minStar: 25, maxStar: 49, pricePerStar: 20000, color: '#38bdf8', accent: '#e0f2fe' },
+    { id: 'glory', name: 'Vinh Quang Thần Thoại', icon: 'assets/ranks/glory.png', isMythic: true, minStar: 50, maxStar: 99, pricePerStar: 20000, color: '#f5b942', accent: '#fef08a' },
+    { id: 'immortal', name: 'Chí Tôn Thần Thoại', icon: 'assets/ranks/immortal.png', isMythic: true, minStar: 100, maxStar: 250, pricePerStar: 25000, color: '#f43f5e', accent: '#fecdd3' }
   ];
 
   const STAR_BRACKET_PRICES = {
     epic: { label: 'Sử Thi', price: 8000 },
     legend: { label: 'Huyền Thoại', price: 12000 },
-    mythic: { label: 'Thần Thoại (1–24 Sao)', price: 20000 },
-    honor: { label: 'Bách Chiến Thần Thoại (25–49 Sao)', price: 32000 },
-    glory: { label: 'Vinh Quang Thần Thoại (50–99 Sao)', price: 48000 },
-    immortal: { label: 'Chí Tôn Thần Thoại (100+ Sao)', price: 65000 }
+    mythic: { label: 'Thần Thoại 1–24 Sao', price: 15000 },
+    honor: { label: 'Bách Chiến Thần Thoại 25–49 Sao', price: 20000 },
+    glory: { label: 'Vinh Quang Thần Thoại 50–99 Sao', price: 20000 },
+    immortal: { label: 'Chí Tôn Thần Thoại 100+ Sao', price: 25000 }
   };
 
   const MMR_PACKAGES = {
@@ -83,10 +83,10 @@
       }
     }
     const mStar = absStarIdx - MYTHIC_START_INDEX;
-    if (mStar < 25) return 20000;
-    if (mStar < 50) return 32000;
-    if (mStar < 100) return 48000;
-    return 65000;
+    if (mStar < 25) return 15000;
+    if (mStar < 50) return 20000;
+    if (mStar < 100) return 20000;
+    return 25000;
   }
 
   function formatVnd(amount) {
@@ -483,7 +483,7 @@
         toLabel = '10 Trận (Cam kết 8-10 Win)';
         unitLabel = 'Trận';
         totalUnits = 10;
-        basePrice = 220000;
+        basePrice = 150000;
         etaHoursMin = 5;
         etaHoursMax = 9;
       } else if (mode === 'classic_wr') {

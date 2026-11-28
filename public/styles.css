@@ -830,6 +830,18 @@ img {
   position: relative;
 }
 
+.mythic-star-input input[type="number"]::-webkit-outer-spin-button,
+.mythic-star-input input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.mythic-star-input input[type="number"] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+  padding-right: 48px;
+}
+
 .mythic-star-input .input-unit {
   position: absolute;
   right: 12px;
