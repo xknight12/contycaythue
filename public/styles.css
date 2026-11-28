@@ -2302,8 +2302,30 @@ img {
     font-size: 0.98rem;
   }
 
+  .nav-inner {
+    height: 64px;
+    gap: 8px;
+  }
+
+  .nav-links {
+    top: 64px;
+  }
+
+  .mobile-nav-extra .btn-primary {
+    color: #0b0e17;
+    font-weight: 700;
+  }
+
+  .admin-pin-form {
+    flex-direction: column;
+  }
+
+  .admin-pin-form .btn-primary {
+    width: 100%;
+  }
+
   .brand-sub {
-    font-size: 0.65rem;
+    display: none;
   }
 
   .hero-stats,
