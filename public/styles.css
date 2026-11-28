@@ -2226,6 +2226,10 @@ img {
   }
 }
 
+.mobile-nav-extra {
+  display: none;
+}
+
 @media (max-width: 960px) {
   .nav-links {
     display: none;
@@ -2236,12 +2240,27 @@ img {
     background: rgba(8, 12, 24, 0.98);
     border-bottom: 1px solid var(--border);
     flex-direction: column;
-    padding: 16px;
+    padding: 16px 20px;
     gap: 14px;
+    box-shadow: 0 16px 30px rgba(0, 0, 0, 0.6);
   }
 
   .nav-links.open {
     display: flex;
+  }
+
+  .mobile-nav-extra {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+    padding-top: 10px;
+    border-top: 1px solid var(--border);
+  }
+
+  .mobile-nav-extra .btn-ghost,
+  .mobile-nav-extra .btn-primary {
+    flex: 1;
+    text-align: center;
   }
 
   .mobile-menu-btn {
@@ -2250,8 +2269,41 @@ img {
 }
 
 @media (max-width: 720px) {
-  #openAdminBtn, .nav-actions .btn-primary {
+  #openAdminBtn {
     display: none;
+  }
+
+  .nav-actions {
+    gap: 6px;
+  }
+
+  .nav-actions .btn-primary {
+    display: inline-flex;
+    padding: 7px 11px;
+    font-size: 0.8rem;
+  }
+
+  .nav-actions .btn-icon-pill {
+    padding: 6px 9px;
+    font-size: 0.78rem;
+  }
+
+  .brand {
+    gap: 8px;
+  }
+
+  .brand-mark {
+    width: 34px;
+    height: 34px;
+    font-size: 1.15rem;
+  }
+
+  .brand-title {
+    font-size: 0.98rem;
+  }
+
+  .brand-sub {
+    font-size: 0.65rem;
   }
 
   .hero-stats,

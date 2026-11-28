@@ -1116,6 +1116,13 @@
     document.querySelectorAll('#navLinks a').forEach((a) => {
       a.addEventListener('click', () => document.getElementById('navLinks').classList.remove('open'));
     });
+    const mobileAdminBtn = document.getElementById('mobileAdminBtn');
+    if (mobileAdminBtn) {
+      mobileAdminBtn.addEventListener('click', () => {
+        document.getElementById('navLinks').classList.remove('open');
+        openAdmin();
+      });
+    }
 
     // Service tabs
     document.querySelectorAll('.service-tab').forEach((tab) => {
